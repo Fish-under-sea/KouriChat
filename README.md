@@ -1,20 +1,20 @@
-> **⏸️ 暂停维护** · 最近提交：2026-03-25（约 6 个月前）
->
-> 改版已完成、趋于稳定；等 wxautox4 上游发布不兼容的大版本时再跟进适配。
-
 <div align="center">
 
 # KouriChat · 改版
 
-**在虚拟与现实交织处，给予永恒的温柔羁绊**
-
-基于 [KouriChat](https://github.com/KouriChat/KouriChat) 的改版 · 补充新版 `wxautox4` 依赖支持
-
-![version](https://img.shields.io/badge/base-1.4.3.2-ff69b4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white) ![license](https://img.shields.io/badge/license-非商业-red?style=flat-square)
-
 **简体中文** · [English](README.en.md)
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![Base](https://img.shields.io/badge/Base-1.4.3.2-ff69b4?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-DeepAnima%20v1.2%20(Non--Commercial)-red?style=flat-square)
+
+**微信 AI 陪伴助手改版：基于原版 KouriChat，补齐新版 wxautox4 依赖，便于自动化部署**
+
 </div>
+
+> [!WARNING]
+> **维护状态：已归档（Archived）** — 本项目已停止维护并设为只读归档，代码与文档仅作历史参考。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
 

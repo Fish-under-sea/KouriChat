@@ -1,20 +1,20 @@
-> **⏸️ Paused** · Last commit: 2026-03-25 (about 6 months ago)
->
-> The rework is complete and stable; adaptation will resume when `wxautox4` publishes a major incompatible release upstream.
-
 <div align="center">
 
-# KouriChat · Reworked build
-
-**Where the virtual and the real intertwine, a gentle bond that endures**
-
-A reworked build based on [KouriChat](https://github.com/KouriChat/KouriChat) · adds support for the new `wxautox4` dependency
-
-![version](https://img.shields.io/badge/base-1.4.3.2-ff69b4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white) ![license](https://img.shields.io/badge/license-non--commercial-red?style=flat-square)
+# KouriChat · Reworked
 
 [简体中文](README.md) · **English**
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![Base](https://img.shields.io/badge/Base-1.4.3.2-ff69b4?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-DeepAnima%20v1.2%20(Non--Commercial)-red?style=flat-square)
+
+**WeChat AI companion rework: based on upstream KouriChat, adding wxautox4 dependency support for easier automated deployment**
+
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived** — This repository is archived and read-only for historical reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
 
